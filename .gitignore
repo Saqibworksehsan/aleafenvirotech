@@ -8,3 +8,9 @@ dist/
 .vscode/
 
 *.tsbuildinfo
+
+.vite/
+node_modules/
+dist/
+/aleaf-npm-gh-pages/
+

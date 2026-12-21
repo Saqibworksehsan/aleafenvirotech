@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://aleafenvirotech.com/sitemap.xml
